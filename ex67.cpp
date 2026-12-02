@@ -80,9 +80,3 @@ for (int i=1;i <= na/2; i++) {
     return 0;
 }
 */
-
-
-
-
-
-
