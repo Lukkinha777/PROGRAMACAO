@@ -10,14 +10,23 @@ int main() {
 
     cout << "Digite um numero: ";
     cin >> num;
-for (int i = 1; i <= num; i++) {
+
+    for (int i = 1; i <= num; i++) {
       numeros.push_back(i);
-}
+    }
         
-for (int numero : numeros) {
-     resultado *= numero;
-} 
-    cout << "\nO resultado da:  " << resultado;
+    for (int num : numeros) {
+        resultado *= num;
+    } 
+    if (num == 0) {
+        resultado = 0;
+    }
+    if (num < 0 ){
+        resultado *= num;
+}
+
+
+    cout << "\nO resultado da: " << resultado << endl;
 
     return 0;
 }
